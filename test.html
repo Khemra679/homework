@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+</head>
+<body>
+      
+
+<ul>
+  <li class="item">Item 1</li>
+  <li class="item">Item 2</li>
+  <li class="item">Item 3</li>
+</ul>
+
+<script>
+  const listItems = document.querySelectorAll('.item');
+
+  listItems.forEach(item => {
+    item.style.color = 'blue';
+    console.log(item.textContent);
+  });
+</script>
+</body>
+</html>

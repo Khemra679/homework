@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Student Management</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <main class="student-page">
+            <h1>Student Information</h1>
+            <p id="student-status" class="student-status" role="status" aria-live="polite"></p>
+
+            <div class="student-layout">
+                  <section class="student-panel" aria-labelledby="add-heading">
+                        <h2 id="add-heading">Student Management</h2>
+                        <form id="add-student-form" class="student-form">
+                              <label for="new-khmer-name">Khmer Name / ឈ្មោះខ្មែរ</label>
+                              <input id="new-khmer-name" name="khmerName" type="text" required>
+
+                              <label for="new-english-name">English Name</label>
+                              <input id="new-english-name" name="englishName" type="text" required>
+
+                              <label for="new-age">Student Age</label>
+                              <input id="new-age" name="age" type="number" min="1" required>
+
+                              <label for="new-gender">Select Gender</label>
+                              <select id="new-gender" name="gender" required>
+                                    <option value="">Select gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                              </select>
+
+                              <button type="submit" class="student-button">Add Student</button>
+                        </form>
+
+                        <div class="student-table-wrap">
+                              <table class="student-table">
+                                    <thead>
+                                          <tr>
+                                                <th>ID</th>
+                                                <th>Khmer Name</th>
+                                                <th>English Name</th>
+                                                <th>Age</th>
+                                                <th>Gender</th>
+                                                <th>Actions</th>
+                                          </tr>
+                                    </thead>
+                                    <tbody id="add-student-list"></tbody>
+                              </table>
+                        </div>
+                  </section>
+
+                  <section class="student-panel" aria-labelledby="edit-heading">
+                        <h2 id="edit-heading">Student Management</h2>
+                        <form id="edit-student-form" class="student-form">
+                              <label for="edit-id">Student ID</label>
+                              <input id="edit-id" name="id" type="text" readonly placeholder="Select a student">
+
+                              <label for="edit-khmer-name">Khmer Name / ឈ្មោះខ្មែរ</label>
+                              <input id="edit-khmer-name" name="khmerName" type="text" required>
+
+                              <label for="edit-english-name">English Name</label>
+                              <input id="edit-english-name" name="englishName" type="text" required>
+
+                              <label for="edit-age">Student Age</label>
+                              <input id="edit-age" name="age" type="number" min="1" required>
+
+                              <label for="edit-gender">Select Gender</label>
+                              <select id="edit-gender" name="gender" required>
+                                    <option value="">Select gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                              </select>
+
+                              <button id="update-student-button" type="submit" class="student-button" disabled>Update Student</button>
+                        </form>
+
+                        <div class="student-table-wrap">
+                              <table class="student-table">
+                                    <thead>
+                                          <tr>
+                                                <th>ID</th>
+                                                <th>Khmer Name</th>
+                                                <th>English Name</th>
+                                                <th>Age</th>
+                                                <th>Gender</th>
+                                                <th>Actions</th>
+                                          </tr>
+                                    </thead>
+                                    <tbody id="edit-student-list"></tbody>
+                              </table>
+                        </div>
+                  </section>
+            </div>
+      </main>
+
+      <script src="jvs2.js"></script>
+</body>
+</html>

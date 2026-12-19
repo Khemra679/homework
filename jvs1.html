@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Book Collection</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <main class="book-container">
+            <h1>Book Collection</h1>
+
+            <form id="book-form">
+                  <label for="book-title">Title:</label>
+                  <input type="text" id="book-title" name="book-title" required>
+
+                  <label for="book-author">Author:</label>
+                  <input type="text" id="book-author" name="book-author" required>
+
+                  <button type="submit">Add Book</button>
+            </form>
+
+            <section class="book-tools" aria-label="Search and manage books">
+                  <div class="book-search">
+                        <label for="book-search">Search by title or author:</label>
+                        <div class="book-search-controls">
+                              <input type="search" id="book-search" placeholder="Enter a title or author">
+                              <button type="button" id="search-books">Search</button>
+                        </div>
+                  </div>
+                  <button type="button" id="clear-books" class="clear-books">Clear All Books</button>
+            </section>
+
+            <table>
+                  <thead>
+                        <tr>
+                              <th>Title</th>
+                              <th>Author</th>
+                        </tr>
+                  </thead>
+                  <tbody id="book-list"></tbody>
+            </table>
+      </main>
+
+      <script src="jvs.js"></script>
+</body>
+</html>
